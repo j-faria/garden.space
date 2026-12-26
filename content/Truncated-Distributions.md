@@ -1,10 +1,7 @@
 ---
-layout: post
-lang: en
-ref: blogpost
-comments: true
-title:  Truncated Distributions
-author: joao
+title: Truncated Distributions
+author: João
+draft: "false"
 ---
 In a Bayesian model, each parameter needs a prior distribution. To set these priors, we sometimes want to use standard probability distributions but constrained to some interval $[a,b]$ inside their support. How to do this?
 
